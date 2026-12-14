@@ -1,4 +1,4 @@
-const CACHE_NAME = 'jqsj-review-pwa-v1';
+const CACHE_NAME = 'jqsj-review-pwa-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
